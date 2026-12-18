@@ -1,2 +1,2 @@
 # python_fun
-Code I've collected thus far
+Code I've written thus far
